@@ -9,8 +9,8 @@ export default defineConfig({
       includeAssets: ['icons/*.png'],
       manifest: {
         id: '/warikan/',
-        name: 'わりかん',
-        short_name: 'わりかん',
+        name: 'Split Bill',
+        short_name: 'Split Bill',
         description:
           'かんたん割り勘計算。無料・広告なし・ログイン不要・オフライン対応。Split the bill — free, no ads, no login, offline.',
         lang: 'ja',

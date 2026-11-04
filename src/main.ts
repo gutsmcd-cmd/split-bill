@@ -18,7 +18,7 @@ const save = () => saveJSON(KEY, st);
 const app = document.getElementById('app')!;
 const WEIGHTS = [0.5, 1, 1.5, 2, 3];
 
-function setLang(l: Lang) { st.lang = l; t = dicts[l]; document.documentElement.lang = l; document.title = t.app; save(); render(); }
+function setLang(l: Lang) { st.lang = l; t = dicts[l]; document.documentElement.lang = l; document.title = 'Split Bill'; save(); render(); }
 function syncPersons() {
   while (st.persons.length < st.people) st.persons.push({ name: '', weight: 1 });
   st.persons.length = st.people;
@@ -154,5 +154,5 @@ function render() {
   renderResult();
 }
 document.documentElement.lang = st.lang;
-document.title = t.app;
+document.title = 'Split Bill';
 render();
