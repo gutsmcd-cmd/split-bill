@@ -12,8 +12,8 @@ export default defineConfig({
         name: 'Split Bill',
         short_name: 'Split Bill',
         description:
-          'かんたん割り勘計算。無料・広告なし・ログイン不要・オフライン対応。Split the bill — free, no ads, no login, offline.',
-        lang: 'ja',
+          'Split the bill — free, no ads, no login, offline.',
+        lang: 'en',
         theme_color: '#16A34A',
         background_color: '#F3FBF5',
         display: 'standalone',

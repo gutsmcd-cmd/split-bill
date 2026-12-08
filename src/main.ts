@@ -11,7 +11,7 @@ interface State {
 }
 const KEY = 'warikan:v1';
 const st: State = loadJSON<State>(KEY, {
-  lang: 'ja', amount: '', people: 2, tip: 0, tipCustom: false, unitIdx: 1, mode: 'up', currency: 'JPY', uneven: false, persons: [],
+  lang: 'en', amount: '', people: 2, tip: 0, tipCustom: false, unitIdx: 1, mode: 'up', currency: 'JPY', uneven: false, persons: [],
 });
 let t: Dict = dicts[st.lang];
 const save = () => saveJSON(KEY, st);
