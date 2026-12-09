@@ -8,7 +8,7 @@ export default defineConfig({
       registerType: 'autoUpdate',
       includeAssets: ['icons/*.png'],
       manifest: {
-        id: '/warikan/',
+        id: '/split-bill/',
         name: 'Split Bill',
         short_name: 'Split Bill',
         description:
